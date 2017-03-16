@@ -1,0 +1,16 @@
+# General
+  - Always refactor long stretches of procedural code into functions
+  - If reusing another function means returned results that are harder
+  - Utility/Helper functions should be moved to a separate module/file/etc.. if they are cluttering up the module that they are used in
+# Backend
+- Api
+  - Responses
+    - Should always return an object for a requested resource as this allows for easier maintenance when the shape of the requested data changes or that of the resource.
+  - Requests
+    - Should always have flat bodies
+  - Routes
+    - Should accept query params if additional optional data is needed. Don't create extra routes.
+    - Should be namespaced according to the resource or concept they are dealing with
+    - Should feel free to put routes under a certain namespace in a different the related routing file if the namespace is getting to bloated
+    - 
+# Frontend
