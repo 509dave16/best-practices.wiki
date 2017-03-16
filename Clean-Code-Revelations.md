@@ -12,5 +12,5 @@
     - Should accept query params if additional optional data is needed. Don't create extra routes.
     - Should be namespaced according to the resource or concept they are dealing with
     - Should feel free to put routes under a certain namespace in a different the related routing file if the namespace is getting to bloated
-    - 
 # Frontend
+coming soon
