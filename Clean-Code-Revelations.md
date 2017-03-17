@@ -1,6 +1,6 @@
 # General
   - Always refactor long stretches of procedural code into functions
-  - If reusing another function means returned results that are harder
+  - If reusing another function means returned results are harder to use, write a new function or perform some refactoring
   - Utility/Helper functions should be moved to a separate module/file/etc.. if they are cluttering up the module that they are used in
 # Backend
 - Api
