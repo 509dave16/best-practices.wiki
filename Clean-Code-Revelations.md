@@ -12,5 +12,6 @@
     - Should accept query params if additional optional data is needed. Don't create extra routes.
     - Should be namespaced according to the resource or concept they are dealing with
     - Should feel free to put routes under a certain namespace in a different the related routing file if the namespace is getting to bloated
+    - **ALWAYS** make sure that you alternate params segments with static segments so that you don't accidentally have say double static sesgment match up to a single static and sing param segment route. **THAT WOULD BE BAD**
 # Frontend
 coming soon
