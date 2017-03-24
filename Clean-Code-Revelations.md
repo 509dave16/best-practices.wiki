@@ -2,6 +2,9 @@
   - Always refactor long stretches of procedural code into functions
   - If reusing another function means returned results are harder to use, write a new function or perform some refactoring
   - Utility/Helper functions should be moved to a separate module/file/etc.. if they are cluttering up the module that they are used in
+  - Reflect on adding a new library. Check on what exists already in the project and if it meets your needs.
+  - Reflect on using existing routes. Attempt to re-use existing routes as much as possible unless it's very inconvenient or not helpful. At that point you should create a new route.
+  - Pros/Cons for Reflection decisions - List why it's good or not good to do something.
 # Backend
 - Api
   - Responses
